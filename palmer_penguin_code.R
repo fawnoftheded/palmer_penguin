@@ -19,6 +19,8 @@ ggplot(penguin, aes(x = flipper_length_mm, y = body_mass_g, colour = species))+
                       values =c('purple', 'yellow3', 'darkred'))+
   stat_smooth(method = 'lm')
 
+#save the file using ggsave
+ggsave('flipperlbodymass.png')
 #create a subset of data
 penguins_female<- subset(penguin, sex== 'female')
 
